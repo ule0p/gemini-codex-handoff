@@ -1,0 +1,17 @@
+Gemini Codex Handoff is an independent community project. It is not an official
+Google or OpenAI product and is not affiliated with either company.
+
+The task engine is a pinned dependency on Codex Antigravity Handoff:
+https://github.com/ule0p/codex-antigravity-handoff
+Commit: 08b48082cfe6b8b443d76c6cffd627753bcb453b
+Copyright (c) 2026 RealFoye
+Copyright (c) 2026 ule0p and Codex Antigravity Handoff contributors (modifications)
+License: MIT (included in the dependency)
+
+That engine derives from RealFoye/codex-antigravity-duet:
+https://github.com/RealFoye/codex-antigravity-duet
+
+The remote MCP adapter, local authorization flow and Gemini instructions in
+this repository are separate from the engine. Engine logs may retain the
+original Handoff/Duet names. No claim of original authorship is made for
+the upstream task runner, Git worktree or Codex app-server implementation.

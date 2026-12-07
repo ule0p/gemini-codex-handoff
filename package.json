@@ -1,0 +1,23 @@
+{
+  "name": "gemini-codex-handoff",
+  "version": "0.1.0",
+  "description": "Let the Gemini desktop app plan and review while local Codex implements in isolated Git worktrees, through authenticated remote MCP.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/ule0p/gemini-codex-handoff.git" },
+  "homepage": "https://github.com/ule0p/gemini-codex-handoff#readme",
+  "bugs": { "url": "https://github.com/ule0p/gemini-codex-handoff/issues" },
+  "engines": { "node": ">=22.13" },
+  "bin": { "gc-handoff": "bin/handoff.js" },
+  "scripts": {
+    "test": "node --test --disable-warning=ExperimentalWarning test/*.test.js",
+    "start": "node --disable-warning=ExperimentalWarning bin/handoff.js serve"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "codex-antigravity-handoff": "https://codeload.github.com/ule0p/codex-antigravity-handoff/tar.gz/08b48082cfe6b8b443d76c6cffd627753bcb453b",
+    "zod": "^4.6.7"
+  },
+  "keywords": ["gemini", "codex", "mcp", "windows", "git-worktree", "code-review"]
+}
