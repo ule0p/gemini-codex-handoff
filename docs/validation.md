@@ -2,6 +2,8 @@
 
 Checked on Windows with Node.js 24.14.0 on 2026-12-07.
 
+Published GitHub CI also passed on 2026-12-08 (Asia/Shanghai): [Windows and Ubuntu, Node.js 22 and 24](https://github.com/ule0p/gemini-codex-handoff/actions/runs/47871166720).
+
 | Layer | Result |
 | --- | --- |
 | Dependency installation | Installed successfully from the lockfile dependencies; engine pinned to commit `08b48082cfe6b8b443d76c6cffd627753bcb453b` |
@@ -12,7 +14,7 @@ Checked on Windows with Node.js 24.14.0 on 2026-12-07.
 | Public HTTPS connection | Passed through an authorized Cloudflare Quick Tunnel: OAuth discovery, local approval, authorization-code exchange, MCP initialization and discovery of all ten tools |
 | Live Gemini dispatch | Passed from Gemini's web conversation UI after connecting the same account through the desktop app's authorization flow; `project_list`, `codex_models`, `ask_codex` and `task_wait` completed successfully |
 | Native desktop dispatch | The Windows app's connection entry point was inspected; the completed dispatch was initiated in the browser, not independently repeated in the native window |
-| Other operating systems | CI workflow supplied for Windows and Ubuntu with Node 22/24; remote CI has not been run for this new repository |
+| GitHub Actions | All four Windows/Ubuntu × Node.js 22/24 jobs passed dependency installation and the automated suite; real Gemini/Codex acceptance remains a Windows-only check |
 
 ## Live acceptance result
 
